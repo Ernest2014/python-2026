@@ -26,3 +26,17 @@ print('City Name:', city)
     First Name: Ernest
     City Name: Nairobi
     
+## 4. Subtitle
+```python
+first_name= 'Ernest'
+last_name= 'Kipchumba'
+age=27
+city='Nairobi'
+religion='Christian'
+print ('First Name:', first_name)
+print('City Name:', city)
+```
+
+    First Name: Ernest
+    City Name: Nairobi
+    
