@@ -151,7 +151,7 @@ DuckDB старается максимально использовать дос
 
 
 <p align="center">
-  <img src="Images/architecture2.6.svg" alt="DuckDB Memory Management Diagram" width="800" />
+  <img src="Images/architecture2.6.svg" alt="DuckDB Memory Management and Intermediate Spilling" width="800" />
 </p>
 
 Fig.2: DuckDB Memory Management & Intermediate Spilling
@@ -450,9 +450,8 @@ DuckDB также подключается к BI-инструментам, в т
 DuckDB появляется и в обучении бизнес-аналитике. Один из примеров: конвейер финансовой аналитики, объединяющий DuckDB, Parquet, Power BI и DAX для обучения моделированию по схеме «звезда» и построению отчётов с анализом данных во времени.
 
 <p align="center">
-  <img src="Images/architecture6.1.svg" alt="DuckDB Memory Management Diagram" width="800" />
+  <img src="Images/architecture6.1.svg" alt="DuckDB data sources, BI tools and browser dashboards" width="700" />
 </p>
-
 Fig.3:BI & Analytics Integration
 
 ### 6.2 Инженерия данных и ETL
@@ -480,9 +479,8 @@ DuckDB выполняет запросы, а другие инструменты
 * **Клиент-серверный протокол.** Расширение Quack от DuckDB Labs добавляет поддержку удалённого вызова процедур (RPC) без изменения ядра. Аутентификация и авторизация реализуются через функции обратного вызова (callbacks).
 
 <p align="center">
-  <img src="Images/architecture6.3.svg" alt="DuckDB Memory Management Diagram" width="800" />
+  <img src="Images/architecture6.3.svg" alt="DuckDB cloud storage, extensions and ecosystem" width="700" />
 </p>
-
 Fig.4:Cloud & Lakehouse Integration
 
 ### 6.4 Текущие ограничения и будущее развитие
