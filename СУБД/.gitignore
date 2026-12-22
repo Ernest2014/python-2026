@@ -1,0 +1,22 @@
+# Virtual Environment (NEVER upload this)
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files (often large or local-only)
+*.duckdb
+*.db
+
+# Large data files (GitHub has a 100MB limit)
+*.csv
+!flights_sample.csv
+*.xlsx
+*.parquet
+
+# OS specific files
+.DS_Store
+Thumbs.db

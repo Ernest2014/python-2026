@@ -1,0 +1,25 @@
+#System Qualities
+OS Name	Microsoft Windows 11 Pro
+System Model	HP EliteBook 820 G3
+System Type	x64-based PC
+System SKU	L4Q17AV
+Processor	Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz, 2496 Mhz, 2 Core(s), 4 Logical Processor(s)
+BIOS Version/Date	HP N75 Ver. 01.57, 28/07/2022
+BIOS Mode	UEFI
+
+CPU	Intel Core i5-6300U @ 2.40 GHz
+Cores / threads	2 cores, 4 logical processors
+Cache	L1 128 KB, L2 512 KB, L3 3 MB
+RAM	7.9 GB total, 7.4 GB in use (94%) in both screenshots
+Disk	SSD, only 7-8% busy
+GPU	Intel HD Graphics (not used for this work)
+
+#Global Imports
+import duckdb
+import pandas as pd
+import mysql.connector
+import duckdb
+from decimal import Decimal
+from getpass import getpass
+import os
+import psutil
